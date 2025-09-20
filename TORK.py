@@ -7,8 +7,8 @@ import asyncio
 from datetime import datetime
 
 # تنظیمات ربات
-BOT_TOKEN = "8409359651:AAGWv3X02KR6quv6uQX-gK6ZXEppLnAB8WU"
-
+import os
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 # تنظیمات logging
 logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
@@ -206,4 +206,5 @@ def main():
     application.run_polling()
 
 if __name__ == '__main__':
+
     main()
